@@ -2093,10 +2093,10 @@ raw-body@^3.0.2:
     iconv-lite "~0.7.0"
     unpipe "~1.0.0"
 
-react-a11y-dialog@^7.4.1:
-  version "7.4.1"
-  resolved "https://registry.yarnpkg.com/react-a11y-dialog/-/react-a11y-dialog-7.4.1.tgz#0f4203aeb34efc287f7dd4a500257fce0c9637ae"
-  integrity sha512-qSv2RkHk2F+/cPUAnhK/NdHEOxEY4DB07Vtb0jggSgJAdB/mhXmnx0dLTKBFw1Z1DQ7jTMk/JWAZrw6ycQS+hA==
+react-a11y-dialog@^7.5.0:
+  version "7.5.0"
+  resolved "https://registry.yarnpkg.com/react-a11y-dialog/-/react-a11y-dialog-7.5.0.tgz#cd4944566bfefabcf6fb4cf3ad5674804f1cb26f"
+  integrity sha512-n9wv3ruFYvjNAdSXdwMNIu+vfnAkXwZ9kwL86ZUm1JeOHTtdO7VJMJpbR6wn/Gtxau+ef2Jf7OnSBh3h7LfpSw==
   dependencies:
     a11y-dialog "^8.0.1"
 
